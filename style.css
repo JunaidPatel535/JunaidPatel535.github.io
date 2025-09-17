@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F0F0F0;
+  color: #333;
+  text-align: center;
+}
+h1 {
+  color: #007BFF;
+}
+h2 {
+  color: #FF6347;
+
+}
+background-colour:green
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 20px auto;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+<div class>="flexcontainer">
+    <div>about us</div>
+    <div>learn more</div>
+</div>
+
+.flexcontainer {
+    display: flex;
+    flex-direction:row;
+}
